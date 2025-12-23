@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;    
+}
+.num-1{
+    display: none;
+} 
+
+ .container{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    margin-top: 20px;
+    overflow: auto;
+} 
+h3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px 5px;
+    border-radius: 5px;
+    color: wheat;
+    font-size: 20px;
+    text-transform: capitalize;
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.container .igbo-numbers{
+    background-color: rgba(0, 0, 0, 0.4);
+    margin: 10px;
+    padding: 40px;   
+    height: 70vh;
+    overflow-y: scroll; 
+    border-radius: 10px;
+}
+
+.container .igbo-numbers ul{
+    margin: 1px;
+    padding: 15px;
+}
+
+.container .igbo-numbers ul li{
+    list-style: none;
+    background-color: beige;
+    color: black;
+    border: none;
+    font-size: 20px;
+    margin-top: 10px;
+    padding: 8px;
+    text-transform:lowercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+.ber-1{
+    display: none;
+    background-color: red;
+}
+
+#output{
+    width: 100%;
+     display: flex;
+    align-items: center; 
+    justify-content: center;
+    color: white;
+    font-size: 35px;
+}
+.display{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    background-color: green;
+    border-radius: 8px;
+    margin-bottom: -50px;
+}
+
+input{
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 35px;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 5px;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+    font-size: 18px;
+    background-color: yellowgreen;
+    color: white;
+    cursor: progress;
+}
+
+.container .igbo-numbers input:hover{
+    background-color: aliceblue;
+    color: green;
+}
+.container .igbo-numbers ul li:hover{
+    background-color: aliceblue;
+    color: brown;
+}
+p{
+    font-size: 25px;
+    color: black
+}
+.ogu{
+    background-color: green;
+    color: red;
+    margin-left: 10px;
+    font-size: 18.9px;
+    border-radius: 5px;
+    padding: 5px 20px;
+     display: flex;
+    align-items: center;
+    justify-content: center; 
+    margin: 5px;
+} 
+
+nav a{
+    background-color: black;
+    color: wheat;
+    margin-left: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+     display: flex;
+    align-items: center;
+    justify-content: center; 
+    padding: 8px 20px;
+    transition: all 0.5s ease;
+
+}
+a:hover{
+    background-color: lightgrey;
+    color: brown;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+@media(max-width: 480px){
+    .container{
+        display: block;
+    }
+    #output{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 2rem;
+    }
+    .container .igbo-numbers ul li{
+    margin-left: 10%;
+    font-size: 16px;
+    border-radius: 8px;
+    padding: 8px 20px;
+     font-size: 2rem;
+    }
+    .display{
+        margin-bottom: 0;
+    }
+    input{
+        margin: 1rem 0;
+        padding: 5px;
+    }
+}
+
